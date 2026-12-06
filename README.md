@@ -1,49 +1,55 @@
-Hi 👋, I'm Mirion Kiboma
+# Hi, I'm Mirion Moraa Kiboma 👋
 
-💻 Software Engineer | Coding Instructor  
-🎯 Tech Mentor | Innovator  
-🎨 UI/UX Designer | Digital Marketer  
+### Software Developer | Frontend Developer | Coding Instructor | UI/UX Designer
 
-🚀 Passionate about building impactful tech solutions and empowering the next generation through coding.
+I'm a software developer passionate about building practical digital solutions, exploring emerging technologies, and helping young people develop digital skills.
 
-🌟 About Me
-💡 I teach coding and mentor young girls in tech  
-🚀 Currently building: **School Management System**  
-🌱 Learning: Go, AI, and backend development  
-🎯 Goal: To use technology to solve real-world problems  
+I enjoy turning ideas into functional applications and creating user-friendly digital experiences. I also mentor young learners in programming, robotics, and technology.
 
-🛠️ Tech Stack
-FrontEnd development
-Internet Based Programming
-Git versions
-Cloud
+## 🚀 About Me
 
+- 💻 Interested in software development and web technologies.
+- 🎨 Passionate about UI/UX design and creating responsive interfaces.
+- 👩‍💻 Coding instructor and technology mentor.
+- 🤖 Exploring Artificial Intelligence, robotics, and emerging technologies.
+- 🌱 Continuously learning and improving my programming skills.
+- 🤝 Open to collaborations, mentorship, and software development opportunities.
 
+## 🛠️ Technologies & Tools
 
+**Languages**
+- HTML
+- CSS
+- JavaScript
+- Python
+- SQL
+- Go (Golang)
+- Rust
 
-🚀 Projects
-🔹 Uplift Management System
-A web application that connects users to mentors, jobs, and learning opportunities.
+**Tools & Platforms**
+- Git and GitHub
+- Visual Studio Code
+- MySQL
+- Firebase
+- Figma
 
-🔹 Portfolio Website
-A personal portfolio showcasing my skills, projects, and achievements.
+## 💡 Areas of Interest
 
-🔹 Student Dashboard
-A simple dashboard for managing student data and activities.
+- Frontend Development
+- Software Engineering
+- UI/UX Design
+- Artificial Intelligence
+- Database Management
+- Technology Education
+- Robotics and Innovation
 
+## 🌍 Let's Connect
 
-📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=M-Kiboma&show_icons=true&theme=radical)
+- **GitHub:** https://github.com/M-Kiboma/M-Kiboma/
+- **LinkedIn:** https://www.linkedin.com/in/mirion-kiboma-69b7952b8/
+- **Email:** mirionkiboma@gmail.com
 
-🔥 Streak Stats
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?M-Kiboma&theme=radical)
+---
 
+*"Building solutions, sharing knowledge, and using technology to make a difference."*
 
-🌐 Connect With Me
-📧 Email: mirionkiboma@gmail.com 
-💼 LinkedIn:  
-🌍 Portfolio: 
-
-
-✨ Fun Fact
-I love using technology to create opportunities and inspire others to grow in tech 🚀
